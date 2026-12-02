@@ -1,0 +1,866 @@
+<svg class="dataspecer-diagram" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3436.76" height="2047.5" viewBox="1669.5 653 3436.76 2047.5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#000000">
+  <style>
+    .dataspecer-diagram .shape { stroke-width: 1; }
+    .dataspecer-diagram path.relationship { stroke-width: 2; stroke-linejoin: round; }
+    .dataspecer-diagram path.dashed { stroke-dasharray: 5 5; }
+    .dataspecer-diagram path.hit-area { stroke-width: 12; pointer-events: stroke; }
+    .dataspecer-diagram a { cursor: pointer; }
+  </style>
+
+  <!-- Background -->
+  <rect x="1669.5" y="653" width="3436.76" height="2047.5" fill="#ffffff"/>
+
+  <!-- Arrows -->
+  <g class="relationship">
+    <path class="relationship" d="M2480 1730 L2480 1460 L2480 1390 L2480 1730" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2488.485 1721.515 L2480 1730 L2471.515 1721.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M1940 1730 L1940 1860 L2020 1860 L2020 1730" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2011.515 1738.485 L2020 1730 L2028.485 1738.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2028.44 1360 L2028.44 1100" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2019.955 1108.485 L2028.44 1100 L2036.925 1108.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2540 1035 L2166.88 1035" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2175.365 1043.485 L2166.88 1035 L2175.365 1026.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2200 1360 L2200 1250 L2540 1250" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2531.515 1241.515 L2540 1250 L2531.515 1258.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="generalization">
+    <path class="relationship" d="M3259.28 1131 L3330 1131" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3321.515 1122.515 L3330 1131 L3321.515 1139.485 Z" fill="#ffffff" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2060 1730 L2060 2560 L2540 2560" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2531.515 2551.515 L2540 2560 L2531.515 2568.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2180 1730 L2180 2100 L2540 2100" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2531.515 2091.515 L2540 2100 L2531.515 2108.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2300 1730 L2300 1780 L2540 1780" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2531.515 1771.515 L2540 1780 L2531.515 1788.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2540 1620 L2390 1620 L2390 1560 L2540 1560" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2531.515 1551.515 L2540 1560 L2531.515 1568.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3118.32 1440 L3450 1440 L3450 1172" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3441.515 1180.485 L3450 1172 L3458.485 1180.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2553.28 1511 L2540 1545" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2550.991 1540.183 L2540 1545 L2535.183 1534.009" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3360 1811 L3034.16 1811" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3042.645 1819.485 L3034.16 1811 L3042.645 1802.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3360 2103 L3014.64 2103" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3023.125 2111.485 L3014.64 2103 L3023.125 2094.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3360 1980 L3260 1980 L3260 2040 L3360 2040" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3351.515 2031.515 L3360 2040 L3351.515 2048.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3440 2312 L3440 2410 L2850 2410 L2850 2490" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2858.485 2481.515 L2850 2490 L2841.515 2481.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3259.28 1280 L3370 1280 L3370 1510" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3378.485 1501.515 L3370 1510 L3361.515 1501.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M2240 1730 L2240 1940 L3360 1940" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3351.515 1931.515 L3360 1940 L3351.515 1948.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="generalization">
+    <path class="relationship" d="M3594.56 1510 L3594.56 1172" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3586.075 1180.485 L3594.56 1172 L3603.045 1180.485 Z" fill="#ffffff" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3360 1640 L3250 1640 L3250 1730 L3360 1730" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3351.515 1721.515 L3360 1730 L3351.515 1738.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3710 2312 L3710 2480 L4080 2480" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M4071.515 2471.515 L4080 2480 L4071.515 2488.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="generalization">
+    <path class="relationship" d="M4220 2310 L4220 2180 L3890 2180 L3890 1130 L3829.12 1130" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3837.605 1138.485 L3829.12 1130 L3837.605 1121.515 Z" fill="#ffffff" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M4300 1350 L4300 710 L2000 710 L2000 970" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M2008.485 961.515 L2000 970 L1991.515 961.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M4160 1350 L4160 1000 L3259.28 1000" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M3267.765 1008.485 L3259.28 1000 L3267.765 991.515" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M4023.28 1771 L4060 1771" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M4051.515 1762.515 L4060 1771 L4051.515 1779.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <g class="relationship">
+    <path class="relationship" d="M3820 2312 L3820 1870 L4060 1870" fill="none" stroke="#70d6ff"/>
+    <path class="relationship" d="M4051.515 1861.515 L4060 1870 L4051.515 1878.485" fill="none" stroke="#70d6ff"/>
+  </g>
+
+  <!-- Classes and diagrams -->
+  <rect class="shape" x="1890" y="1360" width="663.28" height="370" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="1890.5" y="1360.5" width="662.28" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1381.6">Katalog</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="1894" y="1405.6">profiluje Katalog</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="1894" y="1433.6">https://mff-uk.github.io/specifications/dcat-ap#Catalogue</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1457.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1481.6">- taxonomie témat : Concept Scheme@en profiluje taxonomie témat [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1505.6">- release date@en : xsd:date profiluje release date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1529.6">- language@en : Linguistic System@en profiluje language@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1553.6">- modification date@en : xsd:date profiluje update/modification date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1577.6">- homepage@en : Document@en profiluje homepage@en [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1601.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1625.6">- applicable legislation@en : Legal Resource@en profiluje applicable legislation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1649.6">- rights@en : Rights Statement@en profiluje rights@en [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1673.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1697.6">- description@en : rdf:langString profiluje description@en [1..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1894" y="1721.6">- title@en : rdf:langString profiluje title@en [1..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="1690" y="970" width="476.88" height="130" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="1690.5" y="970.5" width="475.88" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="1694" y="991.6">Licence Document@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="1694" y="1015.6">profiluje License Document@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="1694" y="1043.6">https://mff-uk.github.io/specifications/dcat-ap#LicenceDocument</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="1694" y="1067.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="1694" y="1091.6">- type@en : Licence type@en profiluje Type@en [0..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="2540" y="860" width="719.28" height="466" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="2540.5" y="860.5" width="718.28" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="881.6">Data Service@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="2544" y="905.6">profiluje Data Service@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="2544" y="933.6">https://mff-uk.github.io/specifications/dcat-ap#DataService</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="957.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="981.6">- kontaktní bod : Kind@en profiluje kontaktní bod [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1005.6">- popis přístupového bodu služby : Resource@en profiluje popis přístupového bodu služby [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1029.6">- klíčové slovo : rdf:langString profiluje klíčové slovo [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1053.6">- téma : Data Theme@en profiluje téma [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1077.6">- conforms to@en : Standard@en profiluje conforms to@en [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1101.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1125.6">- přístupový bod služby : Resource@en profiluje přístupový bod služby [1..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1149.6">- title@en : rdf:langString profiluje title@en [1..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1173.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1197.6">- vstupní stránka : Document@en profiluje vstupní stránka [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1221.6">- applicable legislation@en : Legal Resource@en profiluje applicable legislation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1245.6">- access rights@en : Access Rights Statement@en profiluje access rights@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1269.6">- description@en : rdf:langString profiluje description@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1293.6">- format@en : Media Type or Extent@en profiluje Format@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1317.6">- documentation@en : Document@en profiluje page@en [0..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="3330" y="1090" width="499.12" height="82" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="3330.5" y="1090.5" width="498.12" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="3334" y="1111.6">Katalogizovaný zdroj</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="3334" y="1135.6">profiluje Katalogizovaný zdroj</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="3334" y="1163.6">https://mff-uk.github.io/specifications/dcat-ap#CataloguedResource</tspan></text>
+
+
+  <rect class="shape" x="2540" y="2490" width="412.88" height="178" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="2540.5" y="2490.5" width="411.88" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2511.6">Agent@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="2544" y="2535.6">profiluje Agent@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="2544" y="2563.6">https://mff-uk.github.io/specifications/dcat-ap#Agent</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2587.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2611.6">- type@en : Publisher type@en profiluje Type@en [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2635.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2659.6">- name@en : rdf:langString profiluje name@en [1..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="2540" y="1990" width="474.64" height="226" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="2540.5" y="1990.5" width="473.64" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2011.6">Period of Time@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="2544" y="2035.6">profiluje Period of Time@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="2544" y="2063.6">https://mff-uk.github.io/specifications/dcat-ap#PeriodOfTime</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2087.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2111.6">- datum začátku : xsd:date profiluje datum začátku [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2135.6">- datum konce : xsd:date profiluje datum konce [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2159.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2183.6">- beginning@en : Time instant@en profiluje beginning@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="2207.6">- end@en : Time instant@en profiluje end@en [0..1]</tspan></text>
+  </g>
+
+  <rect class="shape" x="2540" y="1710" width="494.16" height="202" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="2540.5" y="1710.5" width="493.16" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1731.6">Location@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="2544" y="1755.6">profiluje Location@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="2544" y="1783.6">https://mff-uk.github.io/specifications/dcat-ap#Location</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1807.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1831.6">- centroid : Literal@en profiluje centroid [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1855.6">- ohraničení oblasti : Literal@en profiluje ohraničení oblasti [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1879.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1903.6">- geometry@en : Geometry@en profiluje geometry@en [0..1]</tspan></text>
+  </g>
+
+  <rect class="shape" x="2540" y="1350" width="578.32" height="322" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="2540.5" y="1350.5" width="577.32" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1371.6">Katalogizační záznam</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="2544" y="1395.6">profiluje Katalogizační záznam</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="2544" y="1423.6">https://mff-uk.github.io/specifications/dcat-ap#CatalogueRecord</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1447.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1471.6">- change type@en : Concept@en profiluje status@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1495.6">- application profile@en : Standard@en profiluje conforms to@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1519.6">- listing date@en : xsd:date profiluje listing date@en [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1543.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1567.6">- description@en : rdf:langString profiluje description@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1591.6">- language@en : Linguistic System@en profiluje Language@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1615.6">- title@en : rdf:langString profiluje title@en [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1639.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="2544" y="1663.6">- modification date@en : xsd:date profiluje update/modification date@en [1..1]</tspan></text>
+  </g>
+
+  <rect class="shape" x="3360" y="1510" width="663.28" height="802" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="3360.5" y="1510.5" width="662.28" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1531.6">Datová sada</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="3364" y="1555.6">profiluje Datová sada</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="3364" y="1583.6">https://mff-uk.github.io/specifications/dcat-ap#Dataset</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1607.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1631.6">- other identifier@en : Identifier@en profiluje identifier@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1655.6">- version notes@en : rdf:langString profiluje version notes@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1679.6">- vstupní stránka : Document@en profiluje vstupní stránka [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1703.6">- kvalifikovaný vztah : Vztah profiluje kvalifikovaný vztah [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1727.6">- prostorové rozlišení (metry) : xsd:decimal profiluje prostorové rozlišení (metry) [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1751.6">- časové rozlišení : xsd:duration profiluje časové rozlišení [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1775.6">- version@en : Literal@en profiluje version@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1799.6">- applicable legislation@en : Legal Resource@en profiluje applicable legislation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1823.6">- access rights@en : Access Rights Statement@en profiluje access rights@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1847.6">- frequency@en : Frequency@en profiluje frequency@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1871.6">- conforms to@en : Standard@en profiluje conforms to@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1895.6">- identifier@en : Literal@en profiluje identifier@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1919.6">- is referenced by@en : Katalogizovaný zdroj profiluje is referenced by@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1943.6">- release date@en : xsd:date profiluje release date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1967.6">- language@en : Linguistic System@en profiluje language@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="1991.6">- modification date@en : xsd:date profiluje update/modification date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2015.6">- provenance@en : Provenance Statement@en profiluje Provenance@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2039.6">- related resource@en : Resource@en profiluje relation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2063.6">- type@en : Dataset Type@en profiluje type/genre@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2087.6">- documentation@en : Document@en profiluje page@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2111.6">- qualified attribution@en : Attribution@en profiluje qualified attribution@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2135.6">- was generated by@en : Activity@en profiluje was generated by@en [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2159.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2183.6">- kontaktní bod : Kind@en profiluje kontaktní bod [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2207.6">- klíčové slovo : rdf:langString profiluje klíčové slovo [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2231.6">- téma : Data Theme@en profiluje téma [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2255.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2279.6">- description@en : rdf:langString profiluje description@en [1..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="3364" y="2303.6">- title@en : rdf:langString profiluje title@en [1..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="4080" y="2310" width="687.6" height="370" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="4080.5" y="2310.5" width="686.6" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2331.6">Dataset Series@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="4084" y="2355.6">profiluje Dataset Series@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="4084" y="2383.6">https://mff-uk.github.io/specifications/dcat-ap#DatasetSeries</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2407.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2431.6">- kontaktní bod : Kind@en profiluje kontaktní bod [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2455.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2479.6">- applicable legislation@en : Legal Resource@en profiluje applicable legislation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2503.6">- frequency@en : Frequency@en profiluje frequency@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2527.6">- release date@en : xsd:date profiluje release date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2551.6">- modification date@en : Literal@en profiluje update/modification date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2575.6">- geographical coverage@en : Location@en profiluje spatial/geographical coverage@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2599.6">- temporal coverage@en : Period of Time@en profiluje temporal coverage@en [0..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2623.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2647.6">- description@en : rdf:langString profiluje description@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4084" y="2671.6">- title@en : rdf:langString profiluje title@en [1..*]</tspan></text>
+  </g>
+
+  <rect class="shape" x="4060" y="1350" width="663.28" height="682" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="4060.5" y="1350.5" width="662.28" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1371.6">Distribuce</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="4064" y="1395.6">profiluje Distribuce</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="4064" y="1423.6">https://mff-uk.github.io/specifications/dcat-ap#Distribution</tspan></text>
+
+  <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1447.6">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1471.6">- status@en : Distribution Status@en profiluje status@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1495.6">- velikost v bajtech : xsd:nonNegativeInteger profiluje velikost v bajtech [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1519.6">- formát komprese : Media Type@en profiluje formát komprese [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1543.6">- URL souboru ke stažení : Resource@en profiluje URL souboru ke stažení [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1567.6">- typ média : Media Type@en profiluje typ média [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1591.6">- formát balíčku : Media Type@en profiluje formát balíčku [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1615.6">- prostorové rozlišení (metry) : xsd:decimal profiluje prostorové rozlišení (metry) [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1639.6">- časové rozlišení : xsd:duration profiluje časové rozlišení [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1663.6">- applicable legislation@en : Legal Resource@en profiluje applicable legislation@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1687.6">- linked schemas@en : Standard@en profiluje conforms to@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1711.6">- release date@en : xsd:date profiluje release date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1735.6">- language@en : Linguistic System@en profiluje Language@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1759.6">- modification date@en : xsd:date profiluje update/modification date@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1783.6">- rights@en : Rights Statement@en profiluje rights@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1807.6">- title@en : rdf:langString profiluje title@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1831.6">- documentation@en : Document@en profiluje page@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1855.6">- has policy@en : Policy@en profiluje has policy@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1879.6">- checksum@en : Checksum@en profiluje checksum@en [0..1]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1903.6">&lt;&lt;povinné&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1927.6">- přístupová adresa : Resource@en profiluje přístupová adresa [1..*]</tspan></text>
+  </g>
+  <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1951.6">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1975.6">- availability@en : Concept@en profiluje availability@en [0..1]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="1999.6">- description@en : rdf:langString profiluje description@en [0..*]</tspan></text>
+  </g>
+  <g class="attribute">
+    <text fill="#000000" xml:space="preserve"><tspan x="4064" y="2023.6">- format@en : Media Type or Extent@en profiluje format@en [0..1]</tspan></text>
+  </g>
+
+  <rect class="shape" x="4630" y="1750" width="455.76" height="82" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="4630.5" y="1750.5" width="454.76" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="4634" y="1771.6">Legal Resource@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="4634" y="1795.6">profiluje Legal Resource@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="4634" y="1823.6">https://mff-uk.github.io/specifications/dcat-ap#LegalResource</tspan></text>
+
+
+  <rect class="shape" x="4630" y="1890" width="397.68" height="82" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="4630.5" y="1890.5" width="396.68" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="4634" y="1911.6">Time instant@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="4634" y="1935.6">profiluje Time instant@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="4634" y="1963.6">https://mff-uk.github.io/specifications/dcat-ap#Instant</tspan></text>
+
+
+  <rect class="shape" x="4630" y="2040" width="403.12" height="82" rx="0" fill="#ffffff" stroke="#000000"/>
+  <g class="class">
+    <rect class="shape" x="4630.5" y="2040.5" width="402.12" height="55.5" rx="0" fill="#70d6ff"/>
+    <text fill="#000000" xml:space="preserve"><tspan x="4634" y="2061.6">Activity@en</tspan></text>
+
+    <text fill="#4b5563" xml:space="preserve"><tspan x="4634" y="2085.6">profiluje Activity@en</tspan></text>
+  </g>
+  <text fill="#6b7280" xml:space="preserve"><tspan x="4634" y="2113.6">https://mff-uk.github.io/specifications/dcat-ap#Activity</tspan></text>
+
+
+  <!-- Arrow labels -->
+  <g class="relationship">
+    <rect class="shape" x="2424.52" y="1400" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2424.52" y="1400" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2480" y="1417.8">has part@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2480" y="1441.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2429.92" y="1334" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2429.92" y="1334" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2450.96" y="1348.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="1924.52" y="1835" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1924.52" y="1835" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1980" y="1852.8">katalog</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="1980" y="1876.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="1969.92" y="1738" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="1969.92" y="1738" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1990.96" y="1752.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="1961.76" y="1193" width="133.36" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="1961.76" y="1193" width="133.36" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2028.44" y="1210.8">licence@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2028.44" y="1234.8">(license@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2028.44" y="1258.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="1978.36" y="1108" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="1978.36" y="1108" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1999.4" y="1122.8">[0..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2297.96" y="998" width="110.96" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2297.96" y="998" width="110.96" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2353.44" y="1015.8">licence@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2353.44" y="1039.8">(license@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2353.44" y="1063.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2174.88" y="1007" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2174.88" y="1007" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2195.92" y="1021.8">[0..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2303.32" y="1225" width="133.36" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2303.32" y="1225" width="133.36" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2370" y="1242.8">služba</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2370" y="1266.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="2489.92" y="1222" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2489.92" y="1222" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2510.96" y="1236.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2244.52" y="2535" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2244.52" y="2535" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2300" y="2552.8">creator@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2300" y="2576.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2489.92" y="2532" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2489.92" y="2532" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2510.96" y="2546.8">[0..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2271.48" y="2075" width="177.04" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2271.48" y="2075" width="177.04" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2360" y="2092.8">temporal coverage@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2360" y="2116.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2489.92" y="2072" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2489.92" y="2072" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2510.96" y="2086.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2284.52" y="1743" width="270.96" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2284.52" y="1743" width="270.96" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2420" y="1760.8">geographical coverage@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2420" y="1784.8">(spatial/geographical coverage@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2420" y="1808.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="2489.92" y="1752" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2489.92" y="1752" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2510.96" y="1766.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2334.52" y="1553" width="110.96" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2334.52" y="1553" width="110.96" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2390" y="1570.8">source@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2390" y="1594.8">(Source@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2390" y="1618.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2489.92" y="1532" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2489.92" y="1532" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2510.96" y="1546.8">[0..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3381.64" y="1281" width="136.72" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3381.64" y="1281" width="136.72" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3450" y="1298.8">primary topic@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3450" y="1322.8">&lt;&lt;povinné&gt;&gt;</tspan></text>
+    <rect class="shape" x="3399.92" y="1180" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3399.92" y="1180" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3420.96" y="1194.8">[1..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2491.16" y="1503" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2491.16" y="1503" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2546.64" y="1520.8">záznam</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2546.64" y="1544.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2567.84" y="1324" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2567.84" y="1324" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2588.88" y="1338.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3061.6" y="1774" width="270.96" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3061.6" y="1774" width="270.96" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3197.08" y="1791.8">geographical coverage@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3197.08" y="1815.8">(spatial/geographical coverage@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3197.08" y="1839.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="3042.16" y="1783" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3042.16" y="1783" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3063.2" y="1797.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3098.8" y="2078" width="177.04" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3098.8" y="2078" width="177.04" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3187.32" y="2095.8">temporal coverage@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3187.32" y="2119.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="3022.64" y="2075" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3022.64" y="2075" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3043.68" y="2089.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3204.52" y="1973" width="110.96" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3204.52" y="1973" width="110.96" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3260" y="1990.8">source@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3260" y="2014.8">(Source@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3260" y="2038.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="3309.92" y="2012" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3309.92" y="2012" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3330.96" y="2026.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3089.52" y="2385" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3089.52" y="2385" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3145" y="2402.8">creator@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3145" y="2426.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="2799.92" y="2462" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="2799.92" y="2462" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2820.96" y="2476.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3277.4" y="1370" width="185.2" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3277.4" y="1370" width="185.2" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3370" y="1387.8">poskytuje datovou sadu</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3370" y="1411.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="3319.92" y="1482" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3319.92" y="1482" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3340.96" y="1496.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="2733.32" y="1915" width="133.36" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="2733.32" y="1915" width="133.36" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="2800" y="1932.8">datová sada</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="2800" y="1956.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="3309.92" y="1912" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3309.92" y="1912" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3330.96" y="1926.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3187.4" y="1660" width="125.2" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3187.4" y="1660" width="125.2" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3250" y="1677.8">has version@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3250" y="1701.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="3309.92" y="1702" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3309.92" y="1702" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3330.96" y="1716.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3843.36" y="2467" width="103.28" height="26" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3843.36" y="2467" width="103.28" height="26" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3895" y="2484.8">in series@en</tspan></text>
+    <rect class="shape" x="4029.92" y="2452" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="4029.92" y="2452" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="4050.96" y="2466.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3083.32" y="673" width="133.36" height="74" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3083.32" y="673" width="133.36" height="74" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3150" y="690.8">licence@en</tspan></text>
+
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3150" y="714.8">(license@en)</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3150" y="738.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="1949.92" y="942" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="1949.92" y="942" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="1970.96" y="956.8">[0..1]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3604.56" y="975" width="210.16" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3604.56" y="975" width="210.16" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3709.64" y="992.8">služba pro přístup k datům</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3709.64" y="1016.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="3267.28" y="972" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="3267.28" y="972" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3288.32" y="986.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3986.16" y="1746" width="110.96" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3986.16" y="1746" width="110.96" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="4041.64" y="1763.8">sample@en</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="4041.64" y="1787.8">&lt;&lt;volitelné&gt;&gt;</tspan></text>
+    <rect class="shape" x="4009.92" y="1743" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="4009.92" y="1743" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="4030.96" y="1757.8">[0..*]</tspan></text>
+  </g>
+
+  <g class="relationship">
+    <rect class="shape" x="3873.32" y="1845" width="133.36" height="50" rx="15" fill="#ffffff"/>
+    <rect class="shape" x="3873.32" y="1845" width="133.36" height="50" rx="15" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="3940" y="1862.8">distribuce</tspan></text>
+
+    <text fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan x="3940" y="1886.8">&lt;&lt;doporučené&gt;&gt;</tspan></text>
+    <rect class="shape" x="4009.92" y="1842" width="42.08" height="20" rx="0" fill="#ffffff"/>
+    <rect class="shape" x="4009.92" y="1842" width="42.08" height="20" rx="0" fill="#70d6ff" fill-opacity="0.1"/>
+    <text fill="#000000" text-anchor="middle" xml:space="preserve"><tspan x="4030.96" y="1856.8">[0..*]</tspan></text>
+  </g>
+</svg>

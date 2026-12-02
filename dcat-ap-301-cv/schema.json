@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "/schema.json",
+  "title": "Datová sada",
+  "description": "Kolekce dat poskytovaná či řízená jedním zdrojem, která je k dispozici pro přístup či stažení v jednom či více formátech.",
+  "type": "object",
+  "required": [
+    "id",
+    "type"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "iri"
+    },
+    "type": {
+      "title": "type",
+      "description": "A type of the Dataset.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "iri"
+      }
+    },
+    "release_date": {
+      "title": "release date",
+      "description": "The date of formal issuance (e.g., publication) of the Dataset.",
+      "type": "string",
+      "format": "date"
+    },
+    "geographical_coverage": {
+      "title": "geographical coverage",
+      "description": "The geographical area covered by the dataset.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "iri"
+      }
+    },
+    "frequency": {
+      "title": "frequency",
+      "description": "The frequency at which the Dataset is updated.",
+      "type": "string",
+      "format": "iri",
+      "pattern": "^http://publications\\.europa\\.eu/resource/authority/frequency/.*$"
+    },
+    "téma": {
+      "title": "téma",
+      "description": "Hlavní téma zdroje. Zdroj může mít více témat.",
+      "type": "array",
+      "contains": {
+        "type": "string",
+        "pattern": "^http://publications\\.europa\\.eu/resource/authority/data-theme/.*$"
+      },
+      "items": {
+        "type": "string",
+        "format": "iri"
+      }
+    }
+  }
+}

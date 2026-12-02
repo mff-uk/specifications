@@ -1,0 +1,36 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "id": "@id",
+    "type": "@type",
+    "Datová sada": {
+      "@id": "http://www.w3.org/ns/dcat#Dataset",
+      "@context": {
+        "release_date": {
+          "@id": "http://purl.org/dc/terms/issued",
+          "@type": "xsd:date"
+        },
+        "geographical_coverage": {
+          "@id": "http://purl.org/dc/terms/spatial",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "frequency": {
+          "@id": "http://purl.org/dc/terms/accrualPeriodicity",
+          "@type": "@id"
+        },
+        "type": {
+          "@id": "http://purl.org/dc/terms/type",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "téma": {
+          "@id": "http://www.w3.org/ns/dcat#theme",
+          "@type": "@id",
+          "@container": "@set"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,207 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> a dcat:Catalog;
+    dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/4cf1914f-e4eb-46f7-af9c-a0d3d041603d>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/4cf1914f-e4eb-46f7-af9c-a0d3d041603d> a dcat:Dataset;
+    dct:title "Frequency Named Authority List"@en, "Seznam pojmenovaných orgánů"@cs, "Lista de Autoridades Nombradas por Frecuencia"@es, "Списък с имена на честоти"@bg, "Biežums Nosauktās iestādes saraksts"@lv, "Częstotliwość nazywana listą autorytetów"@pl, "Dažnio institucijų sąrašas"@lt, "Elenco delle autorità con nome di frequenza"@it, "Frekvensnamn på myndighetslista"@sv, "Frequentie Named Authority List"@nl, "Gyakoriság nevesített hatóság lista"@hu, "Hyppighed navngivet myndighedsliste"@da, "Lista de Autoridades com Nome de Frequência"@pt, "Lista tal-Awtoritajiet bl-Isem tal-Frekwenza"@mt, "Liste der nach Häufigkeit benannten Behörden"@de, "Liste des autorités désignées par fréquence"@fr, "Popis nadležnih tijela imenovanih za frekvenciju"@hr, "Sageduse järgi määratud asutuste nimekiri"@et, "Seznam imenovanih organov s pogostostjo"@sl, "Viranomaisen nimeämien taajuuksien luettelo"@fi, "Zoznam orgánov pomenovaných podľa frekvencie"@sk, "Lista autorităților desemnate în funcție de frecvență"@ro, "Liosta na nÚdarás Ainmnithe le haghaidh Minicíocht"@ga, "Κατάλογος αρχής με ονομασία συχνότητας"@el, "Список іменованих частот"@uk;
+    dct:references <http://publications.europa.eu/resource/authority/frequency>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/frequency/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/frequency>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/frequency/rdf/skos_core/frequencies-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/frequency/rdf/skos_core/frequencies-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/28a24daa-3d2c-469e-bcb6-8a8d3e46d72d>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/28a24daa-3d2c-469e-bcb6-8a8d3e46d72d> a dcat:Dataset;
+    dct:title "File type Named Authority List"@en, "Dateityp Named Authority List"@de, "Tipo de ficheiro Lista de Autoridades Nomeadas"@pt, "Tipo di file Named Authority List"@it, "Vrsta datoteke Seznam imenovanih organov"@sl, "Cineál comhaid Liosta Údaráis Ainmnithe"@ga, "Bestandstype Named Authority List"@nl, "Tipo de archivo Lista de Autoridades Nombradas"@es, "Typ pliku Nazwana lista organów"@pl, "Тип на файла Наименуван списък на органите"@bg, "Τύπος αρχείου Κατάλογος ονομαστικών αρχών"@el, "Тип файлу Список іменованих органів"@uk, "Dens fulde navn er Named Authority List."@da, "Faila tips Nosauktās iestādes saraksts"@lv, "Faili tüüp Nimega Asutuste nimekiri"@et, "Failo tipas Pavadintas institucijų sąrašas"@lt, "Filtyp Namngiven myndighetslista"@sv, "Fájltípus Elnevezett hatósági lista"@hu, "Tiedostotyyppi Nimetty auktoriteettiluettelo"@fi, "Tip de fișier Listă de autorități desemnate"@ro, "Tip ta' fajl Lista tal-Awtorità bl-Isem"@mt, "Typ souboru Seznam pojmenovaných autorit"@cs, "Typ súboru Zoznam pomenovaných orgánov"@sk, "Type de fichier Liste des autorités nommées"@fr, "Vrsta datoteke Imenovani popis tijela"@hr;
+    dct:references <http://publications.europa.eu/resource/authority/file-type>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/file-type/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/file-type>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/file-type/rdf/skos_core/filetypes-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/file-type/rdf/skos_core/filetypes-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/468f745b-19e2-4d0c-bb33-ce07a826223b>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/468f745b-19e2-4d0c-bb33-ce07a826223b> a dcat:Dataset;
+    dct:title "Language Named Authority List"@en, "Списък на органите с наименование на езика"@bg, "Popis tijela s imenom jezika"@hr, "Seznam organov z imenom jezika"@sl, "Sprog navngivet myndighedsliste"@da, "Valodas nosaukums Iestādes saraksts"@lv, "Κατάλογος αρχής με ονομασία γλώσσας"@el, "A hatóság által megnevezett nyelv"@hu, "Elenco delle autorità denominate nella lingua"@it, "Jazyk Zoznam orgánov s názvom"@sk, "Kalba Pavadintų institucijų sąrašas"@lt, "Keel Nimetatud asutus Nimekiri"@et, "Kieleksi nimetyn viranomaisen luettelo"@fi, "Lijst met naam van de taal"@nl, "Lingwa Isem Lista ta’ Awtorità"@mt, "Liosta na nÚdarás Ainmnithe Teanga"@ga, "Lista autorității cu nume de limbă"@ro, "Lista de Autoridades de Idiomas"@es, "Lista de Autoridades de Nomeação de Línguas"@pt, "Lista organów o nazwie językowej"@pl, "Liste der benannten Behörden in der Sprache"@de, "Liste d’autorités nommées par la langue"@fr, "Seznam orgánů s názvem „Jazyk“"@cs, "Språk namngiven myndighetsförteckning"@sv, "Список авторитетів мови"@uk;
+    dct:references <http://publications.europa.eu/resource/authority/language>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/language/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/language>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/language/rdf/skos_core/languages-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/language/rdf/skos_core/languages-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/ead73c5d-43d7-4f0e-92dd-8e3b1fecab40>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/ead73c5d-43d7-4f0e-92dd-8e3b1fecab40> a dcat:Dataset;
+    dct:title "Stádas dáileacháin Liosta an Údaráis Ainmnithe"@ga, "Distribution status Named Authority List"@en, "Distributiestatus Named Authority List"@nl, "Fordelingsstatus Navngivet myndighedsliste"@da, "Jakelutila Nimetty viranomainen Luettelo"@fi, "Levitamise olek Nimega asutuste nimekiri"@et, "Lista de Autoridades Nomeadas"@pt, "État de la distribution Nommé Liste des autorités"@fr, "Sadales statuss Nosauktās iestādes saraksts"@lv, "Status distribucije Popis imenovanih tijela"@hr, "Status distribucije Seznam imenovanih organov"@sl, "Status dystrybucji Nazwana lista władz"@pl, "Stav distribuce Seznam pojmenovaných orgánů"@cs, "Stav distribúcie Zoznam menovaných orgánov"@sk, "Utdelningsstatus Namngiven myndighetslista"@sv, "Platinimo būsena Pavadintų institucijų sąrašas"@lt, "Liste der benannten Behörden (Named Authority List)"@de, "Statutul distribuției Lista autorității desemnate"@ro, "Κατάσταση διανομής Κατάλογος ονομαστικών αρχών"@el, "Stato della distribuzione Elenco delle autorità nominate"@it, "Status tad-distribuzzjoni Lista tal-Awtoritajiet Magħżula"@mt, "Forgalmazási állapot Megnevezett hatóság listája"@hu, "Състояние на разпространение Наименуван списък на органите"@bg, "Estado de distribución Lista de autoridades designadas"@es, "Статус дистрибуції Названий список органів"@uk;
+    dct:references <http://publications.europa.eu/resource/authority/distribution-status>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/distribution-status/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/distribution-status>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/distribution-status/rdf/skos_core/distribution-status-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/distribution-status/rdf/skos_core/distribution-status-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/c2439f08-479c-4157-94fe-18036a4f15b7>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/c2439f08-479c-4157-94fe-18036a4f15b7> a dcat:Dataset;
+    dct:title "IANA Media Types"@en;
+    dct:references <https://www.iana.org/assignments/media-types>;
+    sh:pattern "^http://www\\.iana\\.org/assignments/media-types/.*$";
+    dcat:landingPage <https://www.iana.org/assignments/media-types>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://www.iana.org/assignments/media-types>;
+  dcat:accessURL <https://www.iana.org/assignments/media-types>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/861b5770-28dd-406d-bd2a-267ac5a8a1b1>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/861b5770-28dd-406d-bd2a-267ac5a8a1b1> a dcat:Dataset;
+    dct:title "Planned availability Named Authority List"@en, "Planuojamas prieinamumas Pavadintas institucijų sąrašas"@lt, "Disponibilidad planificada Lista de Autoridades nombradas"@es, "Tervezett elérhetőség Megnevezett hatóság listája"@hu, "Plánovaná dostupnost Seznam jmenovaných orgánů"@cs, "Plānotā pieejamība ar nosaukumu “Iestāžu saraksts”"@lv, "Disponibilitate planificată Lista autorității desemnate"@ro, "Načrtovana razpoložljivost Seznam imenovanih organov"@sl, "Geplande beschikbaarheid Benoemde lijst autoriteit"@nl, "Geplante Verfügbarkeit Named Authority List"@de, "Planerad tillgänglighet Namngiven myndighetslista"@sv, "Planirana dostupnost Navedeni popis tijela"@hr, "Planlagt tilgængelighed Navngivet Myndighedsliste"@da, "Planowana dostępność Lista Nazwany Urząd"@pl, "Plánovaná dostupnosť Menovaný zoznam orgánov"@sk, "Планирана наличност Наименуван списък на органите"@bg, "Planeeritud kättesaadavus Nimetatud asutuste nimekiri"@et, "Suunniteltu saatavuus Nimitetyn viranomaisen luettelo"@fi, "Infhaighteacht Phleanáilte Liosta na nÚdarás Ainmnithe"@ga, "Disponibilité prévue Liste des autorités désignées"@fr, "Προγραμματισμένη διαθεσιμότητα Κατάλογος Αρχής"@el, "Disponibilidade planeada Lista de Autoridades Nomeadas"@pt, "Disponibbiltà ppjanata Lista tal-Awtorità bl-isem"@mt, "Disponibilità pianificata Elenco Autorità Nominale"@it;
+    dct:references <http://publications.europa.eu/resource/authority/planned-availability>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/planned-availability/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/planned-availability>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/planned-availability/rdf/skos_core/planned-availability-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/planned-availability/rdf/skos_core/planned-availability-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/f41c2df8-4c3d-44a1-a818-8eb1c20c74d6>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/f41c2df8-4c3d-44a1-a818-8eb1c20c74d6> a dcat:Dataset;
+    dct:title "Checksum algorithm members"@en;
+    dct:references <https://spdx.org/rdf/terms/#d4e2129>;
+    sh:pattern "^http://spdx.org/rdf/terms#checksumAlgorithm_[^/]+$";
+    dcat:landingPage <https://spdx.org/rdf/terms/#d4e2129>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://spdx.org/rdf/terms/#d4e2129>;
+  dcat:accessURL <https://spdx.org/rdf/terms/#d4e2129>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/8ec8e702-b3ec-4cad-85b1-49dc93b59cd9>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/8ec8e702-b3ec-4cad-85b1-49dc93b59cd9> a dcat:Dataset;
+    dct:title "Data theme Named Authority List"@en, "Adattéma Megnevezett hatóságok listája"@hu, "Andmevaldkond Nimetatud asutuste nimekiri"@et, "Datatema Namngiven myndighetslista"@sv, "Datatema Navngivet Myndighedsliste"@da, "Datenthema benannte Behörde Liste"@de, "Datu tēma “Iestāžu saraksts”"@lv, "Duomenų tema „Institucijų sąrašas“"@lt, "Gegevensthema Benoemde lijst autoriteit"@nl, "Тема на данните Наименуван списък на органите"@bg, "Podaci Tema Naziv Popis tijela"@hr, "Podatkovna tema Seznam imenovanih organov"@sl, "Tema datelor Lista autorității cu denumirea"@ro, "Tema dati Named Authority List"@it, "Tema de dados Lista de Autoridades Nomeadas"@pt, "Tema de datos Nombre de la autoridad Lista"@es, "Tema ta’ Data Isem Lista ta’ Awtorità"@mt, "Temat danych Wykaz nazw organów"@pl, "Thème de données Nommé Liste d’autorité"@fr, "Tietoryhmä Nimettyjen viranomaisten luettelo"@fi, "Téama Sonraí Liosta na nÚdarás Ainmnithe"@ga, "Téma údajov Menovaný zoznam orgánov"@sk, "Téma údajů s názvem Seznam orgánů"@cs, "Θέμα δεδομένων Κατάλογος αρχών"@el;
+    dct:references <http://publications.europa.eu/resource/authority/data-theme>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/data-theme/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/data-theme>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/data-theme/rdf/skos_core/data-theme-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/data-theme/rdf/skos_core/data-theme-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/b7704b34-f12b-486e-8f24-4c5f6c8c8ee8>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/b7704b34-f12b-486e-8f24-4c5f6c8c8ee8> a dcat:Dataset;
+    dct:title "ADMS Publisher Type"@en;
+    dct:references <http://purl.org/adms/publishertype/1.0>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://purl\\.org/adms/publishertype/[^/]+$";
+    dcat:landingPage <http://purl.org/adms/publishertype/1.0>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <http://purl.org/adms/publishertype/1.0>;
+  dcat:accessURL <http://purl.org/adms/publishertype/1.0>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/e2cd6288-60f7-4f00-a5b3-09ba06a244d4>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/e2cd6288-60f7-4f00-a5b3-09ba06a244d4> a dcat:Dataset;
+    dct:title "ADMS Licence Type"@en;
+    dct:references <http://purl.org/adms/licencetype/1.0>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://purl\\.org/adms/licencetype/[^/]+$";
+    dcat:landingPage <http://purl.org/adms/licencetype/1.0>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <http://purl.org/adms/licencetype/1.0>;
+  dcat:accessURL <http://purl.org/adms/licencetype/1.0>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/375bbd15-02ce-4498-b955-2158e9ed5606>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/375bbd15-02ce-4498-b955-2158e9ed5606> a dcat:Dataset;
+    dct:title "Access right Named Authority List"@en, "Списък на органите с права за достъп"@bg, "Adgangsret navngivet myndighed Liste"@da, "Ceart rochtana Liosta na nÚdarás Ainmnithe"@ga, "Derecho de acceso Nombre de la autoridad Lista"@es, "Direito de acesso Lista de Autoridades Nomeadas"@pt, "Diritto di accesso Nominata Autorità"@it, "Dreptul de acces Lista autorității desemnate"@ro, "Droit d’accès Liste des autorités désignées"@fr, "Hozzáférés a Megnevezett hatóság listájához"@hu, "Piekļuves tiesību nosaukums — iestādes saraksts"@lv, "Juurdepääsuõigus Nimekirjaga asutuste nimekiri"@et, "Pravica dostopa do seznama imenovanih organov"@sl, "Pravo pristupa Naziv Popis tijela"@hr, "Prawo dostępu Lista Nazwany Urząd"@pl, "Prieigos teisė Pavadintas institucijų sąrašas"@lt, "Prístupové právo Menovaný zoznam orgánov"@sk, "Pääsyoikeus Nimettyjen viranomaisten luettelo"@fi, "Toegangsrecht met naam autoriteitslijst"@nl, "Přístupové právo Seznam pojmenovaných orgánů"@cs, "Zugriffsrecht Named Authority List"@de, "Lista ta’ Awtorità bl-isem ta’ Dritt ta’ Aċċess"@mt, "Δικαίωμα πρόσβασης Λίστα επωνύμων αρχών"@el, "Åtkomsträtt Namngiven myndighetslista"@sv;
+    dct:references <http://publications.europa.eu/resource/authority/access-right>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/access-right/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/access-right>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/access-right/rdf/skos_ap_act/access-right-skos-ap-act.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/access-right/rdf/skos_ap_act/access-right-skos-ap-act.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/9ca3e77d-a483-4b1c-9eb5-b895f80088e3>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/9ca3e77d-a483-4b1c-9eb5-b895f80088e3> a dcat:Dataset;
+    dct:title "Corporate body Named Authority List"@en, "Liste der benannten Behörden"@de, "Popis imenovanih tijela"@hr, "Κατάλογος εταιρικών οντοτήτων με ονομασία αρχής"@el, "Списък на юридическите лица с наименование на органа"@bg, "Lista autorității desemnate a organismului corporativ"@ro, "Корпоративний орган Названий список органів"@uk, "Lista ta' Awtoritajiet Magħżula ta' Korp Korporattiv"@mt, "Asutuse nimeline asutus Nimekiri"@et, "Bedrijfslichaam Named Authority List"@nl, "Corporate body Named Authority List"@pl, "Korporátní orgán Jmenovaný orgán Seznam"@cs, "Organisaatio nimeltä Viranomaisluettelo"@fi, "Organo societario Elenco delle autorità designate"@it, "Seznam imenovanih organov gospodarskih družb"@sl, "Virksomhedens navngivne myndighedsliste"@da, "Zoznam menovaných orgánov právnickej osoby"@sk, "Liste des autorités désignées par l'organisme corporatif"@fr, "Comhlacht corparáideach Ainmnithe Liosta an Údaráis"@ga, "Organismo corporativo Lista de autoridades designadas"@es, "Bolagsorganisation med namngiven myndighetsförteckning"@sv, "Korporatīvās struktūras nosauktās iestādes saraksts"@lv, "Entidade societária designada Lista de autoridades"@pt, "Įmonės pavadinimas Institucijos sąrašas"@lt, "Hatósági névjegyzék (Corporate Body Named Authority List)"@hu;
+    dct:references <http://publications.europa.eu/resource/authority/corporate-body>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/corporate-body/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/corporate-body>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/corporate-body/rdf/skos_ap_act/corporatebodies-skos-ap-act.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/corporate-body/rdf/skos_ap_act/corporatebodies-skos-ap-act.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/d1cedce4-90d9-4f7d-b7e1-98cf5cb966f3>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/d1cedce4-90d9-4f7d-b7e1-98cf5cb966f3> a dcat:Dataset;
+    dct:title "Dataset type Named Authority List"@en, "Tietokokonaisuuden tyyppi Nimetty viranomainen Luettelo"@fi, "Tip ta’ sett ta’ data Isem Lista ta’ Awtorità"@mt, "Tipo de conjunto de dados Lista de entidades nomeada"@pt, "Tipo de conjunto de datos Lista de autoridad nombrada"@es, "Τύπος συνόλου δεδομένων Κατάλογος αρχών"@el, "Andmekogumi liik Nimetatud asutuste nimekiri"@et, "Datasættype Navngivet Myndighedsliste"@da, "Datauppsättningstyp Namngiven myndighetslista"@sv, "Datensatztyp Named Authority List"@de, "Datu kopas tips Nosaukums Iestādes saraksts"@lv, "Duomenų rinkinio tipas Institucijų sąrašas"@lt, "Gegevenssettype Naam autoriteitslijst"@nl, "Tipo di set di dati Named Authority List"@it, "Tipul setului de date Lista autorității numite"@ro, "Typ datového souboru Pojmenovaný seznam autorit"@cs, "Typ súboru údajov Zoznam orgánov s názvom"@sk, "Typ zbioru danych Lista Nazwany Urząd"@pl, "Vrsta nabora podatkov Seznam imenovanih organov"@sl, "Vrsta skupa podataka Naziv Popis tijela"@hr, "Adatkészlet típusa Megnevezett hatóságok listája"@hu, "Вид на набора от данни Наименуван списък на органите"@bg, "Cineál tacair sonraí Ainmnithe Liosta na nÚdarás"@ga, "Type d’ensemble de données Nommé Liste des autorités"@fr;
+    dct:references <http://publications.europa.eu/resource/authority/dataset-type>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/dataset-type/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/dataset-type>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/dataset-type/rdf/skos_core/dataset-types-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/dataset-type/rdf/skos_core/dataset-types-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/13ef218b-2465-4624-b1c3-8811ce8e0e4c>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/13ef218b-2465-4624-b1c3-8811ce8e0e4c> a dcat:Dataset;
+    dct:title "Continent Named Authority List"@en, "Списък на органите на континента"@bg, "Continent Named Authority saraksts"@lv, "Elenco delle autorità denominate continente"@it, "Kontinens neve: Hatósági lista"@hu, "Kontinentens namngivna myndighetslista"@sv, "Lijst van autoriteiten met naam van het continent"@nl, "Liosta Údarás Ainmnithe na Mór-Roinne"@ga, "Lista autorităților cu numele continentului"@ro, "Lista de Autoridades Continentes"@es, "Lista de Autoridades Nomeadas pelo Continente"@pt, "Lista organów o nazwie kontynentu"@pl, "Lista ta’ Awtorità bl-Ismijiet Kontinentali"@mt, "Liste der benannten Behörden des Kontinents"@de, "Liste des autorités désignées par le continent"@fr, "Liste med navngivet myndighed på kontinentet"@da, "Mandri nimeline asutuste nimekiri"@et, "Manner-Nimettyjen viranomaisten luettelo"@fi, "Popis tijela imenovanih kontinentom"@hr, "Seznam organov z imenom celina"@sl, "Seznam orgánů s názvem kontinent"@cs, "Zoznam orgánov s názvom Continental"@sk, "Κατάλογος αρχών με ονομασία ηπείρου"@el, "Žemyno institucijų sąrašas"@lt;
+    dct:references <http://publications.europa.eu/resource/authority/continent>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/continent/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/continent>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/continent/rdf/skos_core/continents-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/continent/rdf/skos_core/continents-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/f28d8d00-efd4-4236-99ce-6f3b0fa64372>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/f28d8d00-efd4-4236-99ce-6f3b0fa64372> a dcat:Dataset;
+    dct:title "Countries and territories Named Authority List"@en, "Țări și teritorii Lista autorităților desemnate"@ro, "Lande og områder, der er nævnt som myndighedsliste"@da, "Χώρες και εδάφη που ονομάζονται Κατάλογος Αρχών"@el, "Списък на държавите и териториите с наименование"@bg, "Tíortha agus críocha Liosta na nÚdarás Ainmnithe"@ga, "Länder och territorier Lista över namngivna myndigheter"@sv, "Šalys ir teritorijos Pavadintų institucijų sąrašas"@lt, "Kraje i terytoria Nazwana lista władz"@pl, "Landen en gebieden Named Authority List"@nl, "Lista de países y territorios designados"@es, "Liste der benannten Länder und Gebiete"@de, "Paesi e territori Elenco delle autorità designate"@it, "Pays et territoires Nommés Liste des Autorités"@fr, "Popis imenovanih tijela zemalja i područja"@hr, "Riigid ja territooriumid Nimekiri Asutused"@et, "Seznam imenovanih organov držav in ozemelj"@sl, "Seznam zemí a území jmenovaného orgánu"@cs, "Valstis un teritorijas Nosaukto iestāžu saraksts"@lv, "Zoznam krajín a území s menovaným orgánom"@sk, "Maat ja alueet, jotka on nimetty viranomaisluetteloksi"@fi, "Pajjiżi u territorji Lista tal-Awtoritajiet Magħżula"@mt, "Lista de Autoridades de Países e Territórios Nomeados"@pt, "Країни та території Список іменованих органів"@uk, "Országok és területek nevesített hatósági listája"@hu;
+    dct:references <http://publications.europa.eu/resource/authority/country>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/country/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/country>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/country/rdf/skos_core/countries-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/country/rdf/skos_core/countries-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/0319eb46-cdd9-4f1f-8773-59580d7f21ee>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/0319eb46-cdd9-4f1f-8773-59580d7f21ee> a dcat:Dataset;
+    dct:title "Place Named Authority List"@en;
+    dct:references <http://publications.europa.eu/resource/authority/place>;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core>;
+    sh:pattern "^http://publications\\.europa\\.eu/resource/authority/place/.*$";
+    dcat:landingPage <https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/place>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <https://publications.europa.eu/resource/distribution/place/rdf/skos_core/places-skos.rdf>;
+  dcat:accessURL <https://publications.europa.eu/resource/distribution/place/rdf/skos_core/places-skos.rdf>
+].
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88> dcat:dataset <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/5254ca4a-bc3b-4697-9e8b-0f0a986b5dc9>.
+<https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88/dataset/5254ca4a-bc3b-4697-9e8b-0f0a986b5dc9> a dcat:Dataset;
+    dct:title "Geonames"@en;
+    dct:references <http://sws.geonames.org/>;
+    sh:pattern "^https://sws.geonames.org/[0-9]+/$";
+    dcat:landingPage <http://sws.geonames.org/>;
+    dcat:distribution [
+  a dcat:Distribution;
+  dcat:downloadURL <http://sws.geonames.org/>;
+  dcat:accessURL <http://sws.geonames.org/>
+].
