@@ -16,7 +16,7 @@
 
 
 <https://mff-uk.github.io/specifications/dcat-ap#> a prof:Profile, dsv:ApplicationProfile;
-    dsv:controlledVocabularies <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88>.
+    dsv-cv:controlledVocabularies <https://mff-uk.github.io/specifications/dcat-ap/controlled-vocabulary-catalog/3380f69e-138c-4c8d-b067-316e25615d88>.
 :Catalogue dct:isPartOf <https://mff-uk.github.io/specifications/dcat-ap#>;
     a dsv:TermProfile;
     skos:prefLabel "Catalogue"@en, "Catalogo"@it, "Catalogue"@fr, "Catálogo"@es, "Katalog"@cs, "Κατάλογος"@el, "فهرس قوائم البيانات"@ar, "カタログ"@ja, "Katalog"@da;
